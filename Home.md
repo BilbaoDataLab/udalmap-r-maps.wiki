@@ -2,6 +2,12 @@ Esta página es la guía del taller de introducción al análisis y visualizaci�
 
 Para saber más sobre el taller inicial sobre los datos de Udalmaps de diciembre 2016 consulta: http://bilbaodatalab.wikitoki.org/2016/12/05/puesta-en-marcha-en-r-y-mapas-con-datos-de-udalmap/
 
+# Otros datos 
+
+Informaicón sobre datos udalmap http://www.eustat.eus/about/datos/acerca_udalmap_c.pdf 
+
+# Cronología del taller
+
 Teoría
 1. Introducción a la disciplina del Análisis de Datos 10 min
 2. Workflow de un proyecto de Analizar datos 10 min
@@ -11,3 +17,5 @@ Práctica
 
 4.  Gráficos con hoja de cálculo (Google Spreadsheets)
 5.  Mapas (Carto)
+
+
