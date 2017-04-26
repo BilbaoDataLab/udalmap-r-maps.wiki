@@ -3,9 +3,9 @@ Datos: indicadores de Udalmap. https://github.com/BilbaoDataLab/udalmap-r-maps/t
 
 Usaremos los siguientes datos:
 
-+ M.1.1.1 Generación de residuos urbanos por habitante y año (kg./hab./año). CSV: https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-M.1.1.1.csv y [(hoja de cálculo)](https://docs.google.com/spreadsheets/d/1bUdiC_BxpB8QwXIBHe2MYUbWdcEqZSjIkZZqvEL6rvg/edit?usp=sharing)
-+ E.4.1.1 PIB municipal per cápita (€). CSV: https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-E.4.1.1.csv y [(hoja de cálculo)](https://docs.google.com/spreadsheets/d/1xw1uBSxPEG_9SAPgE4c5u4l3Tis8DvU7ZcMK2Y4qwfI/edit?usp=sharing)
-+ S.1.1.1 Población total (habitantes). CSV:  https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-S.1.1.1.csv y [(hoja de cálculo)](https://docs.google.com/spreadsheets/d/1bUdiC_BxpB8QwXIBHe2MYUbWdcEqZSjIkZZqvEL6rvg/edit?usp=sharing)
++ M.1.1.1 Generación de residuos urbanos por habitante y año (kg./hab./año). CSV: https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-M.1.1.1.csv 
++ E.4.1.1 PIB municipal per cápita (€). CSV: https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-E.4.1.1.csv
++ S.1.1.1 Población total (habitantes). CSV:  https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-S.1.1.1.csv
 
 ## A. Gráficos con hoja de cálculo
 Para el taller usaremos Google Spreadsheets pero cualquier procesador de hojas de cálculo (Libre Office, Gnumeric, Excel) tendrá las mismas funciones.
@@ -16,7 +16,7 @@ Importar los datos.
 Ojo: indicar el delimitador para tsv y csv.
 Google spreadsheets lo hace solo, pero otros programas te preguntan qué quieres hacer.
 
-Vamos a trabajar en esta hoja de cálculo https://docs.google.com/spreadsheets/d/1oFTS1yYL20BoyASmnf_R3oVw-x5FlKIRZwROGHVyR24/edit?usp=sharing
+Vamos a trabajar en [esta hoja de cálculo](https://docs.google.com/spreadsheets/d/1sTocfWE69kxpIp9fF75qtljCAeOUN7Cxsti2uakW3s4/edit#gid=246977890) donde hemos recopilado los tres indicadores en diferentes pestañas
 
 ### 2. Tanteos estadísticos: va de números
 
