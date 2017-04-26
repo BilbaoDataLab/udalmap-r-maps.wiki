@@ -6,8 +6,8 @@ Para saber más sobre el taller inicial sobre los datos de Udalmaps de diciembre
 
 Teoría
 1. Introducción a la disciplina del Análisis de Datos (10 min) https://github.com/BilbaoDataLab/udalmap-r-maps/raw/master/presentaciones/170426_intro-analisis-visiualizacion-datos_UPV.pdf
-2. Workflow de un proyecto de Analizar datos 10 min
-3. Demo de un workflow completo utilizando R con los datos de Udalmap 10 min 
+2. Workflow de un proyecto de Analizar datos (10 min) https://rpubs.com/haxier/workflow-datos
+3. Demo de un workflow completo utilizando R con los datos de Udalmap (10 min) http://rpubs.com/haxier/demo-udalmap-r 
 
 Práctica
 
