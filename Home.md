@@ -39,6 +39,8 @@ Importar los datos.
 Ojo: indicar el delimitador para tsv y csv.
 Google spreadsheets lo hace solo, pero otros programas te preguntan qué quieres hacer.
 
+Vamos a trabajar en esta hoja de cálculo https://docs.google.com/spreadsheets/d/1oFTS1yYL20BoyASmnf_R3oVw-x5FlKIRZwROGHVyR24/edit?usp=sharing
+
 ### 2. Tanteos estadísticos: va de números
 
 Primeros tanteos: media, mediana, rangos.
