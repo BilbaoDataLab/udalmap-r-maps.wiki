@@ -64,4 +64,13 @@ Intro a mapas. Capas y elementos de los mapas digitales. (pdf)
 Visualizando basura por habitante en un mapa.
 
 1. Crea un usuario en [Carto.com](https://carto.com)
-2. Añade bases de datos
+2. Añade bases de datos:
+ + S.1.1.1 
+ + Mapa de contornos de términos municipales: https://numeroteca.carto.com/tables/udalerriak_wgs84/public Este archivo es un modificado de http://euskalgeo.net/es/node/138 en el que se han dejado solamente los municipios y se han modificado sus nombres para que coincidan con los de las tablas de udalmap. 
+3. Crea un mapa
+4. Añade la capa de municipios.
+5. Join entre municipios y S.1.1.1 con las columnas `iz_oficial` y `name`. Añade las columnas con datos de residuos
+6. Da estilo a la capa municipio por alguno de los años
+7. Añade widget por ese año para añadir histograma al mapa
+
+
