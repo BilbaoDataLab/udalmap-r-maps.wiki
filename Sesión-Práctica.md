@@ -45,9 +45,10 @@ Visualizando basura por habitante en un mapa.
 1. Crea un usuario en [Carto.com](https://carto.com)
 2. Añade bases de datos:
  + S.1.1.1 
- + Mapa de contornos de términos municipales: https://numeroteca.carto.com/tables/udalerriak_wgs84/public Este archivo es un modificado de http://euskalgeo.net/es/node/138 en el que se han dejado solamente los municipios y se han modificado sus nombres para que coincidan con los de las tablas de udalmap. 
+ + Mapa de contornos de términos municipales https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/data/udalerriak_wgs84_cleaned-names.geojson ([el archivo también puedes descargarlo de aquí](https://numeroteca.carto.com/tables/udalerriak_wgs84/public). Este archivo es un modificado de http://euskalgeo.net/es/node/138 en el que se han dejado solamente los municipios y se han modificado sus nombres para que coincidan con los de las tablas de udalmap. 
 3. Crea un mapa
 4. Añade la capa de municipios.
-5. Join entre municipios y S.1.1.1 con las columnas `iz_oficial` y `name`. Añade las columnas con datos de residuos
-6. Da estilo a la capa municipio por alguno de los años
-7. Añade widget por ese año para añadir histograma al mapa
+5. Sitútate en la capa `udalerriak_wgs84_cleaned-names` y ve a "analysys.2 Selecciona "join columns from 2nd layer". Esto te permitirá hacer un "Join2 entre dos bases de datos seleccionando sus datos comunes, que son sus nombres. Selecciona las columnas `iz_oficial` y `name`. Añade a la base de datos de los contornos los valores las columnas con datos de residuos por municipio.
+6. Da estilo a la capa municipio por alguna de las variables de residuos de un año (pestaña "style").
+7. Añade widget por ese año para añadir histograma al mapa.
+8. Publica el mapa
