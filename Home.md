@@ -16,4 +16,6 @@ Práctica
 
 # Otros datos 
 
+"Chuleta" de indicadores de Udalmap https://github.com/BilbaoDataLab/udalmap-r-maps/wiki/Indicadores-Udalmap
+
 Información sobre datos udalmap http://www.eustat.eus/about/datos/acerca_udalmap_c.pdf 
