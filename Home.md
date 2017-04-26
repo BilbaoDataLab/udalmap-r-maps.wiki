@@ -27,8 +27,8 @@ Datos: indicadores de Udalmap. https://github.com/BilbaoDataLab/udalmap-r-maps/t
 Usaremos los siguientes datos:
 
 + M.1.1.1 Generación de residuos urbanos por habitante y año (kg./hab./año) https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-M.1.1.1.csv
-+ E.4.1.1 PIB municipal per cápita (€) https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-E.4.1.1.csv
-+ S.1.1.1 Población total (habitantes) https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-S.1.1.1.csv
++ E.4.1.1 PIB municipal per cápita (€) https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-E.4.1.1.csv 
++ S.1.1.1 Población total (habitantes) https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-S.1.1.1.csv [(hoja de cálculo)](https://docs.google.com/spreadsheets/d/1bUdiC_BxpB8QwXIBHe2MYUbWdcEqZSjIkZZqvEL6rvg/edit?usp=sharing)
 
 ## A Gráficos con hoja de cálculo
 Para el taller usaremos Google Spreadsheets pero cualquier procesador de hojas de cálculo (Libre Office, Gnumeric, Excel) tendrá las mismas funciones.
