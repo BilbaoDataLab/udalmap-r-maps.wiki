@@ -16,7 +16,7 @@ B. Práctica [+info](https://github.com/BilbaoDataLab/udalmap-r-maps/wiki/Sesi%C
 
 # Otros datos 
 
-"Chuleta" de indicadores de Udalmap https://github.com/BilbaoDataLab/udalmap-r-maps/wiki/Indicadores-Udalmap
+"Chuleta" de indicadores de Udalmap https://github.com/BilbaoDataLab/udalmap-r-maps/wiki/Indicadores-Udalmap y en euskera https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/data/aldagaiak-udalmap.pdf
 
 Información sobre datos udalmap http://www.eustat.eus/about/datos/acerca_udalmap_c.pdf 
 
