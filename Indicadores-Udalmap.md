@@ -1,5 +1,5 @@
 Este listado es la "chuleta" de los indicadores descargados de la web de Udalmap en diciembre 2016. 
-Consulta este PDF con todos los datos: https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/data/variables-udalmap.pdf
+Consulta este PDF con todos los datos: https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/doc/variables-udalmap.pdf
 
 Los diferentes archivos de los indicadores pueden descargarse en https://github.com/BilbaoDataLab/udalmap-r-maps/tree/master/out/csv 
 ___
