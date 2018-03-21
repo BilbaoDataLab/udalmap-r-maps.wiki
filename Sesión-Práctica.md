@@ -1,5 +1,10 @@
-Tour por piratepad y por github.
-Datos: indicadores de Udalmap. https://github.com/BilbaoDataLab/udalmap-r-maps/tree/master/data
+## Tour por piratepad y por github ¿para qué los usamos?
+
+* Piratepad (http://piratepad.net/) es una herramienta para compartir texto en directo y documentar.
+* Github (https://github.com) es una herramienta para documentar y hacer seguimiento del código de un proyecto.
+
+## Datos: indicadores de Udalmap. 
+Puedes acceder a ellos en https://github.com/BilbaoDataLab/udalmap-r-maps/tree/master/data
 
 Usaremos los siguientes datos:
 
@@ -8,6 +13,9 @@ Usaremos los siguientes datos:
 + S.1.1.1 Población total (habitantes). CSV:  https://github.com/BilbaoDataLab/udalmap-r-maps/blob/master/out/csv/es-S.1.1.1.csv
 
 ## A. Gráficos con hoja de cálculo
+
+Para este taller vamos a usar Google Spreadsheets por comodidad y ya que no requiere instalación, pero las mismas o parecidas funcionalidades están disponibles en software libre como Libre Office.
+
 Para el taller usaremos Google Spreadsheets pero cualquier procesador de hojas de cálculo (Libre Office, Gnumeric, Excel) tendrá las mismas funciones.
 
 ### 1. Preparar los datos
