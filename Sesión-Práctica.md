@@ -1,5 +1,5 @@
 Tour por piratepad y por github.
-Datos: indicadores de Udalmap. https://github.com/BilbaoDataLab/udalmap-r-maps/tree/master/out/csv 
+Datos: indicadores de Udalmap. https://github.com/BilbaoDataLab/udalmap-r-maps/tree/master/data
 
 Usaremos los siguientes datos:
 
